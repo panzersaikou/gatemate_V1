@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "GateMate",
+    "slug": "gatemate",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "ios": { "supportsTablet": true },
+    "web": { "bundler": "metro" }
+  }
+}
